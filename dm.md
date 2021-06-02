@@ -13,7 +13,7 @@ https://www.hkdm688.com/
 
 https://anime-pictures.net/
 
-http://konachan.com/
+https://konachan.net/
 
 
 
