@@ -4,7 +4,7 @@ https://www.banyinjia3.com/
 
 https://m.9c9ccc.com/nanren/fanhaoliebiao/
 
-http://192.177.81.3/
+https://www.huabandm.net/
 
 https://www.hkdm688.com/
 
